@@ -408,3 +408,7 @@ Change Logs
 
 - 创建第一个版本
 - 实现个股历史数据的获取
+
+## Related MCP tools
+
+- [SEC EDGAR Filings MCP](https://mcpstamp.com/free-servers/sec-edgar-filings-10k-8k-mcp/) lets financial AI assistants query SEC 10-K, 10-Q, and 8-K company filings with zero API keys.
